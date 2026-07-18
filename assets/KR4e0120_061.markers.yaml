@@ -37,6 +37,7 @@ markers:
   - {type: line-break, offset: 18, content: '', id: KR4e0120_WYG_061-1a06}
   - {type: indent, offset: 18, content: 　　　, id: KR4e0120_krp_061-bkkind7}
   - {type: punctuation, offset: 23, content: (, id: KR4e0120_krp_061-bkkpn1}
+  - {type: voice, offset: 23, length: 9, name: note, id: n1}
   - {type: punctuation, offset: 28, content: /, id: KR4e0120_krp_061-bkkpn2}
   - {type: punctuation, offset: 32, content: ), id: KR4e0120_krp_061-bkkpn3}
   - {type: 'kr:newline', offset: 32, content: '
@@ -349,6 +350,7 @@ markers:
   - {type: line-break, offset: 1243, content: '', id: KR4e0120_WYG_061-5a01}
   - {type: indent, offset: 1243, content: 　　　, id: KR4e0120_krp_061-bkkind9}
   - {type: punctuation, offset: 1246, content: (, id: KR4e0120_krp_061-bkkpn4}
+  - {type: voice, offset: 1246, length: 14, name: note, id: n2}
   - {type: substitution, offset: 1252, original: 䆳, replacement: 邃, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20486}}
   - {type: punctuation, offset: 1253, content: /, id: KR4e0120_krp_061-bkkpn5}
   - {type: punctuation, offset: 1260, content: ), id: KR4e0120_krp_061-bkkpn6}
@@ -478,6 +480,7 @@ markers:
   - {type: line-break, offset: 1761, content: '', id: KR4e0120_WYG_061-6b02}
   - {type: indent, offset: 1761, content: 　　　, id: KR4e0120_krp_061-bkkind10}
   - {type: punctuation, offset: 1765, content: (, id: KR4e0120_krp_061-bkkpn7}
+  - {type: voice, offset: 1765, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 1767, content: /, id: KR4e0120_krp_061-bkkpn8}
   - {type: punctuation, offset: 1767, content: ), id: KR4e0120_krp_061-bkkpn9}
   - {type: 'kr:newline', offset: 1767, content: '
@@ -688,4 +691,4 @@ markers:
 
       ', id: KR4e0120_krp_061-bkkkrnewl143}
   back: []
-hash: sha256:0a91c7bfd87fbfb15d93cbd0699f17b5592293402294c4eb75296c951d07e41a
+hash: sha256:417b825aae1dbf1178cb97d1606948e2805f66df77d8a7c8dcb883fb1278ca92

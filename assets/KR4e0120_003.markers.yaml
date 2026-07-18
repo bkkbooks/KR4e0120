@@ -495,6 +495,7 @@ markers:
   - {type: line-break, offset: 1818, content: '', id: KR4e0120_WYG_003-7a03}
   - {type: indent, offset: 1818, content: 　　　, id: KR4e0120_krp_003-bkkind14}
   - {type: punctuation, offset: 1822, content: (, id: KR4e0120_krp_003-bkkpn1}
+  - {type: voice, offset: 1822, length: 34, name: note, id: n1}
   - {type: substitution, offset: 1825, original: 悦, replacement: 悅, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20774}}
   - {type: punctuation, offset: 1836, content: /, id: KR4e0120_krp_003-bkkpn2}
   - {type: punctuation, offset: 1850, content: ), id: KR4e0120_krp_003-bkkpn3}
@@ -596,6 +597,7 @@ markers:
   - {type: line-break, offset: 2177, content: '', id: KR4e0120_WYG_003-8a06}
   - {type: indent, offset: 2177, content: 　　　, id: KR4e0120_krp_003-bkkind17}
   - {type: punctuation, offset: 2187, content: (, id: KR4e0120_krp_003-bkkpn7}
+  - {type: voice, offset: 2187, length: 7, name: note, id: n2}
   - {type: punctuation, offset: 2191, content: /, id: KR4e0120_krp_003-bkkpn8}
   - {type: punctuation, offset: 2194, content: ), id: KR4e0120_krp_003-bkkpn9}
   - {type: 'kr:newline', offset: 2194, content: '
@@ -1122,6 +1124,7 @@ markers:
   - {type: line-break, offset: 4016, content: '', id: KR4e0120_WYG_003-14b04}
   - {type: indent, offset: 4016, content: 　　　　, id: KR4e0120_krp_003-bkkind30}
   - {type: punctuation, offset: 4020, content: (, id: KR4e0120_krp_003-bkkpn10}
+  - {type: voice, offset: 4020, length: 5, name: note, id: n3}
   - {type: punctuation, offset: 4023, content: /, id: KR4e0120_krp_003-bkkpn11}
   - {type: punctuation, offset: 4025, content: ), id: KR4e0120_krp_003-bkkpn12}
   - {type: 'kr:newline', offset: 4025, content: '
@@ -1312,4 +1315,4 @@ markers:
 
       ', id: KR4e0120_krp_003-bkkkrnewl287}
   back: []
-hash: sha256:ee07027ba2cfdf2c8600eeef39d8e60cb724fdde39924f12b563a372e50deea8
+hash: sha256:fa90f17247c6f5f0625787f7b4eec276db46815fe3a367868422c5a1458c9570
